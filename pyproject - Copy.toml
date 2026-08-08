@@ -1,0 +1,33 @@
+[project]
+name = "medical-ai-assistant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi==0.115.0",
+    "numpy<2",
+    "psycopg2-binary==2.9.9",
+    "pydantic==2.9.2",
+    "python-dotenv==1.0.1",
+    "sqlalchemy==2.0.35",
+    "streamlit==1.38.0",
+    "torch>=2.2.0",
+    "torchvision>=0.17.0",
+    "uvicorn[standard]==0.30.6",
+    "openai-whisper",
+    "torchxrayvision",
+    "scikit-learn==1.5.2",
+    "xgboost==2.1.1",
+    "pandas==2.2.2",
+    "spacy==3.7.6",
+    "geopy==2.4.1",
+    "requests==2.32.3",
+    "python-multipart==0.0.9",
+    "joblib==1.4.2",
+    "Pillow==10.4.0",
+    "soundfile==0.12.1",
+]
+
+[tool.uv]
+extra-build-dependencies = { "openai-whisper" = ["setuptools"] }
